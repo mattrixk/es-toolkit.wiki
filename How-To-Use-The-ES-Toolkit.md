@@ -1,6 +1,3 @@
-#How To Use The ES Toolkit
-*How To Use The ES Toolkit*
-
 ###Step 1
 **Download ES for Windows**
 
